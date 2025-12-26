@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="night">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,10 +11,21 @@
       sizes="32x32"
       href="./assets/images/favicon-32x32.png"
     />
-
     <title>Weather app</title>
+    <link rel="stylesheet" href="./src/style/output.css" />
   </head>
   <body>
+    <main>
+      <!-- Le logo et le menu d'unité -->
+      <div class="flex justify-between m-3">
+        <img src="assets/images/logo.svg" alt="logo" />
+        <div class="flex justify-center items-center btn btn-neutral">
+          <img src="assets/images/icon-units.svg" alt="" />
+          <p>Units</p>
+          <img src="assets/images/icon-dropdown.svg" alt="" />
+        </div>
+      </div>
+    </main>
     <script type="module" src="./dist/index.js"></script>
   </body>
 </html>
